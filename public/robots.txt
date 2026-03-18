@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update with production domain after deploy
+Sitemap: https://example.com/sitemap.xml
